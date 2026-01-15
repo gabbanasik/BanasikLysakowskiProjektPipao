@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>portfel.png</file>
+        <file>expenses.png</file>
+        <file>income.png</file>
+    </qresource>
+</RCC>
